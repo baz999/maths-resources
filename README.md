@@ -1,9 +1,9 @@
-Queensland Mathematical Methods Resources
+# Queensland Mathematical Methods Resources
 
-Practice and revision resources for Mathematical Methods.
+## Practice and revision resources for Mathematical Methods.
 
-"One Pagers"
+### "One Pagers"
 
-U4T1 - Further Integration
-U4T2 - Trigonometry
-U4T3 - Continuous & Normal Distributions
+* U4T1 - Further Integration
+* U4T2 - Trigonometry
+* U4T3 - Continuous & Normal Distributions
