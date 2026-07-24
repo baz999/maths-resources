@@ -2,7 +2,7 @@
 
 Practice and revision resources for Mathematical Methods.
 
-## "One Pagers"
+## One Pagers
 
 - [U4T1 - Further Integration](Math-Methods-U4T1.pdf)
 - [U4T2 - Trigonometry](Math-Methods-U4T2.pdf)
